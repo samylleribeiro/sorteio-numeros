@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorteio de Numeros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
+    <h1>Sorteio de Numeros 🎲 </h1>
+
+        <label for="minimo">Numero Minimo:</label>
+        <input type="number" id="minimo" placeholder="Qual o numero minimo?">
+        <br><br>
+        <label for="maximo">Numero Maximo:</label>
+        <input type="number" id="maximo" placeholder="Qual o numero maximo?">
+        <br><br>
+        <button onclick="sortear()">Sortear número 🎲 </button>
+        <button onclick="limpar()">Limpar 🔄 </button>
+    
+    <h2 id="resultado"></h2>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
