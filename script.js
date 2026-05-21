@@ -12,7 +12,7 @@ let resultado = document.getElementById("resultado");
    }
    // conferir se o número maximo e realmente maior qoe o menor
    if  (maximo < minimo) {
-      resultado.innerHTML = "Número maximo precisa ser maior que o menor ❌.";
+      resultado.innerHTML = "Número maximo precisa ser maior que o minimo ❌.";
       document.body.style.backgroundColor = "#ffebee"; 
       resultado.style.color = "#c62828"; 
       return;
