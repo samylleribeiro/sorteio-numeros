@@ -17,7 +17,7 @@ label {
     color: #1565c0;
     font-weight: bold;
     display: inline-block;
-    width: 160px; /* Alinha os textos à esquerda dos inputs */
+    width: 80px; /* Alinha os textos à esquerda dos inputs */
     text-align: right;
     margin-right: 10px;
 }
@@ -28,7 +28,9 @@ input {
     border-radius: 8px;
     outline: none;
     transition: border-color 0.3s;
-    width: 200px;
+    /*pro celular*/
+    width: 80%;
+    max-width: 250px;
 }
 input:focus {
     border-color: #1565c0; /* Escurece a borda ao clicar */
@@ -80,6 +82,10 @@ button:last-of-type {
 }
 button:last-of-type:hover {
     background-color: #607d8b; /* Escurece o cinza azulado no hover */
+}
+button:active {
+    transform: scale(0.95);                     /* Dá uma leve encolhida no botão ao ser clicado */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);   /* Diminui a sombra para parecer que ele afundou */
 }
 /* ===== BOTÃO NOTURNO FLUTUANTE ===== */
 #btn-noturno {
